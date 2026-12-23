@@ -1,0 +1,21 @@
+
+# VS Code & Workspace
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+*.code-workspace
+*.vsix
+.history/
+
+# Node.js / Web Tools
+node_modules/
+dist/
+.next/
+.nuxt/
+.astro/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
