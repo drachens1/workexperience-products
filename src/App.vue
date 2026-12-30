@@ -25,5 +25,6 @@ import { RouterLink } from 'vue-router'
   </div>
   <footer>
     <p class="center">&#169; 2026 Dummy Emporium</p>
+    <a href="https://tomponton.co.uk/" class="link center">Made by Tom Ponton</a>
   </footer>
 </template>

@@ -4,7 +4,8 @@
     --bg-colour: #dddddd;
     --secondary-bg-colour: #fff;
     --border-colour: var(--p-content-border-color);
-    --colour-text: var(#000);
+    --colour-text: #000;
+    --colour-text-hover: #555;
     --free-flow: cubic-bezier(0.2, 0.4, 0.6, 1);
     --discount: red;
     --border-radius: 8px;
@@ -41,18 +42,26 @@ footer {
 header {
     padding: 10px 20px;
     background-color: var(--header-colour);
-    color: var(--main-bg-colour) !important;
+    color: var(--main-bg-colour);
     overflow: hidden;
 }
 
 header a {
-    color: var(--main-bg-colour) !important;
+    color: var(--main-bg-colour);
+}
+
+header a:hover {
+    color: var(--colour-text-hover);
 }
 
 a {
     padding: 10px;
     text-decoration: none;
-    color: black;
+    color: var(--colour-text);
+}
+
+a:hover {
+    color: var(--colour-text-hover);
 }
 
 .products-container {
@@ -448,3 +457,10 @@ a {
     cursor: pointer;
 }
 
+.link {
+    text-decoration: underline;
+}
+
+.link:hover {
+    color: var(--colour-text-hover);
+}
